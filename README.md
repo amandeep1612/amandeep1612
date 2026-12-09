@@ -1,28 +1,38 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=amandeep1612"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=amandeep1612&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-device?username=amandeep1612&mode=dark&v=2026-11-11" width="100%" alt="amandeep1612's code pet" />
-</picture></a>
+<div align="center">
+  <img src="./assets/pixel-cat.svg" width="260" alt="Pixel-art cat beside a terminal" />
 
-<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
+  # amandeep1612
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=amandeep1612&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-about?username=amandeep1612&mode=dark&v=2026-11-11" width="100%" alt="About amandeep1612: Frontend or full-stack engineer" />
-</picture>
+  **Building web apps and IoT projects** 🐾
+</div>
 
-<a href="https://github.com/amandeep1612/amandeep1612"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=amandeep1612&i=0&r=amandeep1612&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=amandeep1612&i=0&r=amandeep1612&mode=dark&v=2026-11-11" width="49%" alt="amandeep1612: " /></picture></a> <a href="https://github.com/amandeep1612/Pawconnect"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=amandeep1612&i=1&r=Pawconnect&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=amandeep1612&i=1&r=Pawconnect&mode=dark&v=2026-11-11" width="49%" alt="Pawconnect: " /></picture></a>
-<a href="https://github.com/amandeep1612/velora"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=amandeep1612&i=2&r=velora&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=amandeep1612&i=2&r=velora&mode=dark&v=2026-11-11" width="49%" alt="velora: " /></picture></a> <a href="https://github.com/amandeep1612/leetcode-repoo"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=amandeep1612&i=3&r=leetcode-repoo&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=amandeep1612&i=3&r=leetcode-repoo&mode=dark&v=2026-11-11" width="49%" alt="leetcode-repoo: " /></picture></a>
+## About Me
+
+👋 Hey, I’m Amandeep, an Information Technology student at VIT Vellore (Class of 2028). I enjoy building web applications and IoT projects, and I’m exploring full-stack development, cloud computing, and AI/ML.
+
+## Projects
+
+| Project | About |
+| --- | --- |
+| [FleetMind](https://github.com/lakshaybalani14/FleetMind) | Team project: an ESP32 and AWS IoT prototype for sensor monitoring, a live dashboard, alerts, and relay controls. |
+| Parkinson’s IoT Project | An IoT project I built related to Parkinson’s monitoring. |
+| [Smart Travel Planner](https://github.com/amandeep1612/TRAVEL-PLANNER) | A travel planner with itinerary planning and budget estimates, built with React, Express, and MongoDB. |
+| [Velora](https://github.com/amandeep1612/velora) | A Next.js and React app starter with Tailwind CSS and Prisma setup. |
+| [Pawconnect](https://github.com/amandeep1612/Pawconnect) | Visit the project repository. |
+| [LeetCode — Python](https://github.com/amandeep1612/leetcode-repoo) | Python problem-solving practice. |
+
+## Languages
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=amandeep1612&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-stack?username=amandeep1612&mode=dark&v=2026-11-11" width="100%" alt="Languages: JavaScript, CSS, C++, Python, Dockerfile, HTML" />
+  <img src="https://www.gitskins.com/api/section/pet-stack?username=amandeep1612&mode=dark&v=2026-11-11" width="100%" alt="Languages used in my public repositories" />
 </picture>
+
+## GitHub Activity
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=amandeep1612&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-log?username=amandeep1612&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+  <img src="https://www.gitskins.com/api/section/pet-log?username=amandeep1612&mode=dark&v=2026-11-11" width="100%" alt="Recent GitHub contributions" />
 </picture>
 
-<a href="https://github.com/amandeep1612">GitHub</a>
-
-<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=amandeep1612">GitSkins</a></sub>
+[Visit my GitHub profile](https://github.com/amandeep1612)
