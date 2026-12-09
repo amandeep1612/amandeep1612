@@ -1,1 +1,17 @@
-
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 320 220" role="img" aria-labelledby="title" shape-rendering="crispEdges">
+  <title id="title">Pixel-art cat beside a terminal</title>
+  <rect x="12" y="74" width="78" height="68" rx="5" fill="#17221d" stroke="#39d66f" stroke-width="4"/>
+  <rect x="16" y="80" width="70" height="10" fill="#39d66f"/>
+  <circle cx="23" cy="85" r="2" fill="#17221d"/><circle cx="31" cy="85" r="2" fill="#17221d"/>
+  <text x="24" y="119" fill="#75f39a" font-family="monospace" font-size="19">&gt;_</text>
+  <rect x="105" y="38" width="38" height="38" fill="#242a33"/><rect x="111" y="28" width="26" height="16" fill="#242a33"/><rect x="117" y="39" width="16" height="20" fill="#e8a1ae"/>
+  <rect x="177" y="38" width="38" height="38" fill="#242a33"/><rect x="183" y="28" width="26" height="16" fill="#242a33"/><rect x="189" y="39" width="16" height="20" fill="#e8a1ae"/>
+  <rect x="96" y="61" width="128" height="94" fill="#242a33"/><rect x="82" y="79" width="20" height="48" fill="#242a33"/><rect x="218" y="79" width="20" height="48" fill="#242a33"/>
+  <rect x="105" y="70" width="110" height="78" fill="#f1eee8"/><rect x="105" y="70" width="26" height="16" fill="#242a33"/><rect x="189" y="70" width="26" height="16" fill="#242a33"/>
+  <rect x="125" y="95" width="12" height="12" fill="#242a33"/><rect x="183" y="95" width="12" height="12" fill="#242a33"/>
+  <rect x="153" y="113" width="14" height="10" fill="#e8899a"/><rect x="143" y="123" width="10" height="5" fill="#242a33"/><rect x="167" y="123" width="10" height="5" fill="#242a33"/>
+  <rect x="111" y="151" width="98" height="34" fill="#242a33"/><rect x="121" y="181" width="30" height="16" fill="#f1eee8"/><rect x="169" y="181" width="30" height="16" fill="#f1eee8"/>
+  <rect x="208" y="155" width="18" height="16" fill="#242a33"/><rect x="222" y="139" width="18" height="22" fill="#242a33"/><rect x="230" y="123" width="18" height="22" fill="#242a33"/><rect x="222" y="117" width="18" height="12" fill="#242a33"/>
+  <rect x="270" y="58" width="10" height="10" fill="#39d66f"/><rect x="280" y="48" width="10" height="10" fill="#39d66f"/><rect x="290" y="58" width="10" height="10" fill="#39d66f"/><rect x="280" y="68" width="10" height="10" fill="#39d66f"/>
+  <rect x="108" y="204" width="112" height="6" fill="#39d66f"/>
+</svg>
